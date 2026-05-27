@@ -1,0 +1,16 @@
+E:\26-05-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Application\bin\Debug\net10.0\Surveillance.Application.deps.json
+E:\26-05-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Application\bin\Debug\net10.0\Surveillance.Application.dll
+E:\26-05-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Application\bin\Debug\net10.0\Surveillance.Application.pdb
+E:\26-05-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Application\bin\Debug\net10.0\Surveillance.Domain.dll
+E:\26-05-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Application\bin\Debug\net10.0\Surveillance.Domain.pdb
+E:\26-05-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Application\obj\Debug\net10.0\Surveillance.Application.csproj.AssemblyReference.cache
+E:\26-05-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Application\obj\Debug\net10.0\Surveillance.Application.GeneratedMSBuildEditorConfig.editorconfig
+E:\26-05-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Application\obj\Debug\net10.0\Surveillance.Application.AssemblyInfoInputs.cache
+E:\26-05-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Application\obj\Debug\net10.0\Surveillance.Application.AssemblyInfo.cs
+E:\26-05-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Application\obj\Debug\net10.0\Surveillance.Application.csproj.CoreCompileInputs.cache
+E:\26-05-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Application\obj\Debug\net10.0\Surveillance.Application.sourcelink.json
+E:\26-05-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Application\obj\Debug\net10.0\Surveill.7CCD550A.Up2Date
+E:\26-05-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Application\obj\Debug\net10.0\Surveillance.Application.dll
+E:\26-05-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Application\obj\Debug\net10.0\refint\Surveillance.Application.dll
+E:\26-05-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Application\obj\Debug\net10.0\Surveillance.Application.pdb
+E:\26-05-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Application\obj\Debug\net10.0\ref\Surveillance.Application.dll

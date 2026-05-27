@@ -1,0 +1,13 @@
+E:\26-05-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Domain\bin\Debug\net10.0\Surveillance.Domain.deps.json
+E:\26-05-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Domain\bin\Debug\net10.0\Surveillance.Domain.dll
+E:\26-05-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Domain\bin\Debug\net10.0\Surveillance.Domain.pdb
+E:\26-05-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Domain\obj\Debug\net10.0\Surveillance.Domain.csproj.AssemblyReference.cache
+E:\26-05-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Domain\obj\Debug\net10.0\Surveillance.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\26-05-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Domain\obj\Debug\net10.0\Surveillance.Domain.AssemblyInfoInputs.cache
+E:\26-05-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Domain\obj\Debug\net10.0\Surveillance.Domain.AssemblyInfo.cs
+E:\26-05-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Domain\obj\Debug\net10.0\Surveillance.Domain.csproj.CoreCompileInputs.cache
+E:\26-05-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Domain\obj\Debug\net10.0\Surveillance.Domain.sourcelink.json
+E:\26-05-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Domain\obj\Debug\net10.0\Surveillance.Domain.dll
+E:\26-05-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Domain\obj\Debug\net10.0\refint\Surveillance.Domain.dll
+E:\26-05-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Domain\obj\Debug\net10.0\Surveillance.Domain.pdb
+E:\26-05-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Domain\obj\Debug\net10.0\ref\Surveillance.Domain.dll
